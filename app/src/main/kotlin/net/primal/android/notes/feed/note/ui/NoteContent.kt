@@ -45,6 +45,7 @@ import net.primal.android.notes.feed.model.toAnnotatedString
 import net.primal.android.notes.feed.note.ui.attachment.NoteAttachments
 import net.primal.android.notes.feed.note.ui.events.InvoicePayClickEvent
 import net.primal.android.notes.feed.note.ui.events.NoteCallbacks
+import net.primal.android.notes.translation.NoteTranslationControls
 import net.primal.android.premium.legend.domain.asLegendaryCustomization
 import net.primal.android.stream.player.LocalStreamState
 import net.primal.android.theme.AppTheme
@@ -129,6 +130,15 @@ fun NoteContent(
                 overflow = overflow,
                 textSelectable = textSelectable,
                 onClick = clickHandler,
+            )
+
+            val translatableText = remember(data) {
+                computeRenderedNoteContent(data = data, expanded = true).refinedText
+            }
+            NoteTranslationControls(
+                sourceText = translatableText,
+                contentColor = contentColor,
+                actionColor = highlightColor,
             )
         }
 

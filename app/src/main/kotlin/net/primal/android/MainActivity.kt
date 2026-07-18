@@ -27,6 +27,8 @@ import net.primal.android.main.REQUESTED_TAB_KEY
 import net.primal.android.navigation.PrimalAppNavigation
 import net.primal.android.navigation.asUrlDecoded
 import net.primal.android.navigation.navigateToNostrConnectBottomSheet
+import net.primal.android.notes.translation.LocalNoteTranslator
+import net.primal.android.notes.translation.NoteTranslator
 import net.primal.android.nostr.notary.NostrNotary
 import net.primal.android.nostr.notary.NostrNotary.NotarySideEffect
 import net.primal.android.nostrconnect.utils.isNostrConnectUrl
@@ -51,6 +53,9 @@ class MainActivity : PrimalActivity() {
 
     @Inject
     lateinit var nip05VerificationService: Nip05VerificationService
+
+    @Inject
+    lateinit var noteTranslator: NoteTranslator
 
     private val deepLinkIntents = MutableSharedFlow<Intent>(
         replay = 1,
@@ -104,6 +109,7 @@ class MainActivity : PrimalActivity() {
                 CompositionLocalProvider(
                     LocalQrCodeDecoder provides qrCodeResultDecoder,
                     LocalNip05VerificationService provides nip05VerificationService,
+                    LocalNoteTranslator provides noteTranslator,
                 ) {
                     PrimalAppNavigation(
                         navController = navController,
