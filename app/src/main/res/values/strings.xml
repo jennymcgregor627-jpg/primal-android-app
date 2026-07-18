@@ -457,6 +457,22 @@
     <string name="feed_reposted_suffix">reposted</string>
     <string name="feed_see_more">See more…</string>
     <string name="feed_more">more</string>
+    <string name="feed_note_translate">Translate</string>
+    <string name="feed_note_translate_with_google">Translate with Google</string>
+    <string name="feed_note_translation_loading">Translating…</string>
+    <string name="feed_note_translation_hide">Hide translation</string>
+    <string name="feed_note_powered_by">powered by</string>
+    <string name="feed_note_powered_by_google_translate">Powered by Google Translate</string>
+    <string name="feed_note_google_translate">Google Translate</string>
+    <string name="feed_note_google_translation_disclaimer">THIS SERVICE MAY CONTAIN TRANSLATIONS POWERED BY GOOGLE. GOOGLE DISCLAIMS ALL WARRANTIES RELATED TO THE TRANSLATIONS, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OF ACCURACY, RELIABILITY, AND ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.</string>
+    <string name="feed_note_open_google_translate">Open Google Translate</string>
+    <string name="feed_note_translation_close">Close</string>
+    <string name="feed_note_translated_on_device">Translated on device</string>
+    <string name="feed_note_translation_already_preferred">Already in your preferred language</string>
+    <string name="feed_note_translation_language_unknown">Language could not be detected</string>
+    <string name="feed_note_translation_language_unsupported">This language pair is not supported</string>
+    <string name="feed_note_translation_service_unavailable">Translation unavailable — tap to retry</string>
+    <string name="feed_note_translation_failed">Translation failed — tap to retry</string>
 
     <string name="timestamp_since_just_now">now</string>
     <string name="timestamp_since_minutes">%1$sm</string>

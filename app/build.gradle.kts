@@ -416,6 +416,8 @@ dependencies {
     "googleImplementation"(libs.firebase.messaging)
     "googleImplementation"(libs.kotlinx.coroutines.play.services)
     "googleImplementation"(libs.mlkit.barcode.scanning)
+    "googleImplementation"(libs.mlkit.language.id)
+    "googleImplementation"(libs.mlkit.translate)
 
     implementation(libs.qrcode.generator)
 
